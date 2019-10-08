@@ -1,0 +1,3 @@
+4C refers to the four criteria for assessing the value of a diamond. It does not refer to a classification of diamonds, which are the first capital abbreviation of four English words. They are:
+1. Carat. The diamond is measured in “carat”, 1 carat = 200 mg (1 carat equals 0.2 g). Each carat is divided into 100 points. For example, a 50-point diamond weighs 0.5 carats. Two diamonds of the same color, clarity and cut grade, the higher the carat number, the higher the value.
+[jewelry](https://www.custom-necklace.com/)
