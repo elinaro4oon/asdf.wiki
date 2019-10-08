@@ -1,0 +1,2 @@
+
+18K gold not only has a hard texture, hardness and wear resistance, it can fix diamonds more firmly. And because of the combination with other metals, there are a lot of colors. The most commonly used to make diamond rings are 18K rose gold and 18K white gold cheap personalized necklaces[[website](https://www.custom-necklace.com/)], which are not only cheap, but also fashionable and beautiful.
